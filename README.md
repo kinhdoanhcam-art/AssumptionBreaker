@@ -88,5 +88,4 @@ See `TESTING.md`.
 AssumptionBreaker.py
 README.md
 TESTING.md
-SUBMISSION_NOTE.md
-```
+````
